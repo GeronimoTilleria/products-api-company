@@ -1,0 +1,42 @@
+export const successResponse = (res, data, message = 'Operación exitosa', status = 200) => {
+  return res.status(status).json({
+    ok: true,
+    message,
+    data,
+  });
+};
+
+export const successResponseAlt = (
+  res,
+  { data = null, message = 'Operación exitosa', statusCode = 200 } = {}
+) => {
+  return res.status(statusCode).json({
+    success: true,
+    message,
+    data,
+  });
+};
+
+export const errorResponse = (
+  res,
+  message = 'Error interno del servidor',
+  status = 500,
+  errors = null
+) => {
+  return res.status(status).json({
+    ok: false,
+    message,
+    errors,
+  });
+};
+
+export const errorResponseAlt = (
+  res,
+  { message = 'Error interno del servidor', statusCode = 500, errors = [] } = {}
+) => {
+  return res.status(statusCode).json({
+    success: false,
+    message,
+    errors,
+  });
+};

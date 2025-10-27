@@ -1,0 +1,48 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+.pnp
+.pnp.js
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Build output
+dist/
+build/
+
+# Logs
+logs
+*.log
+logs/*.log
+
+# Editor configs
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.temp
+*.tmp
+
+# Postman collections local backups
+postman/*.json
+postman/*.backup*
+
+# TypeScript
+*.tsbuildinfo
+
+# Coverage
+coverage/
+
+# Lock files (opcional, si utilizas pnpm no hace falta ignorar los otros)
+# yarn.lock
